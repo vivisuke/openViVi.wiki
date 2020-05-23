@@ -10,4 +10,4 @@ ViVi は優しい vi エディターなので、vi コマンドを有効にし�
 メニューの Settings > viCommand がチェックされていない場合は、それを選んでチェックしましょう。
 それで無事 vi コマンドが使えるようになります。
 
-<img src="" width=600 />
+<img src="https://github.com/vivisuke/openViVi/blob/master/screen/SettingsViCommand.png" width=600 />
