@@ -7,6 +7,7 @@ open source version of ViVi text editor, which supports standard text editors an
 # ■ 
 
 - [キーアサイン](https://github.com/vivisuke/openViVi/wiki/KeyAssign)
+- [vi tutorial](https://github.com/vivisuke/openViVi/wiki/viTutorlal)
 - [vi command](https://github.com/vivisuke/openViVi/wiki/viCommand)
 - [ex command](https://github.com/vivisuke/openViVi/wiki/exCommand)
 
