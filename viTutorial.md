@@ -20,6 +20,8 @@ vi コマンドが有効な場合、挿入モードで Esc キーを押すと、
 
 <img src="https://github.com/vivisuke/openViVi/blob/master/screen/viMode.png" width=600 />
 
+挿入モードでは押下したキーが文書に挿入されますが、vi コマンドモードでは押下したキーは vi コマンドとして解釈されます。
+
 vi コマンドモードから挿入モードに切り替えたい場合は i キーを押すか、右下のモードドロップダウンで「ins」を選びます。
 
 <img src="https://github.com/vivisuke/openViVi/blob/master/screen/toInsMode.png" width=600 />
