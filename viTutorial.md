@@ -11,3 +11,11 @@ ViVi は優しい vi エディターなので、vi コマンドを有効にし�
 それで無事 vi コマンドが使えるようになります。
 
 <img src="https://github.com/vivisuke/openViVi/blob/master/screen/SettingsViCommand.png" width=600 />
+
+## vi モード
+
+vi コマンドが有効な場合、挿入モードで Esc キーを押すと、vi コマンドモードに遷移します。
+<br>vi コマンドモードではテキストカーソル形状がアイビームから文字下半分矩形に変わり、
+右下のモード表示が「ins」から「vi」に変わります。
+
+<img src="https://github.com/vivisuke/openViVi/blob/master/screen/viMode.png" width=600 />
