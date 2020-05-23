@@ -19,3 +19,7 @@ vi コマンドが有効な場合、挿入モードで Esc キーを押すと、
 右下のモード表示が「ins」から「vi」に変わります。
 
 <img src="https://github.com/vivisuke/openViVi/blob/master/screen/viMode.png" width=600 />
+
+vi コマンドモードから挿入モードに切り替えたい場合は i キーを押すか、右下のモードドロップダウンで「ins」を選びます。
+
+<img src="https://github.com/vivisuke/openViVi/blob/master/screen/toInsMode.png" width=600 />
