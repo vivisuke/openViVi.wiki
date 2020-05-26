@@ -61,6 +61,5 @@ vi コマンドを徐々に覚えていくことができる。RPG でレベル�
 vi コマンドを実際に試して、少しずつ覚えていって編集レベルを上げていってほしい。
 
 参照：
-- [vi tutorial](https://github.com/vivisuke/openViVi/wiki/viTutorial)
 - [vi command](https://github.com/vivisuke/openViVi/wiki/viCommand)
 - [ex command](https://github.com/vivisuke/openViVi/wiki/exCommand)
