@@ -10,7 +10,7 @@
 |F6|
 |F7|
 |F8|
-|F9|tags jump|
+|F9|tag jump|
 |F10|
 |F11|
 |F12|
